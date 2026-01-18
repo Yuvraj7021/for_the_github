@@ -1,0 +1,4 @@
+# They are used to ignore the sensitive files
+
+.env
+api_secrete.txt 
